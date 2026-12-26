@@ -65,5 +65,6 @@ The application currently uses browser LocalStorage to save transactions, budget
 - Cloud data synchronization
 
 ## Author
+Tanushka Galande 
 
 Developed as a personal project to practice React and frontend web development.
